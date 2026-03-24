@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+<com.example.drawingapp.MyDrawingView
+    android:id="@+id/MyDrawingView"
+    android:layout_height="550dp"
+    android:layout_width="match_parent"
+    app:layout_constraintTop_toTopOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    android:background="#FFFFFF"
+    />
+
+    <Button
+        android:id="@+id/btnRed"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Red"
+        android:backgroundTint="#FF0000"
+        app:layout_constraintEnd_toStartOf="@id/btnBlue"
+        app:layout_constraintTop_toBottomOf="@id/MyDrawingView"
+        android:layout_marginTop="40dp"
+        android:layout_marginRight="40dp"
+        />
+
+    <Button
+        android:id="@+id/btnBlue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Blue"
+        android:backgroundTint="#0000FF"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/MyDrawingView"
+        android:layout_marginTop="40dp"
+
+        />
+
+    <Button
+        android:id="@+id/btnGreen"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Green"
+        android:backgroundTint="#00FF00"
+        android:textColor="@color/black"
+        app:layout_constraintStart_toEndOf="@id/btnBlue"
+        app:layout_constraintTop_toBottomOf="@id/MyDrawingView"
+        android:layout_marginTop="40dp"
+        android:layout_marginLeft="40dp"
+        />
+
+    <Button
+        android:id="@+id/btnClear"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Clear"
+        android:backgroundTint="#CCCCCC"
+        android:textColor="@color/black"
+        app:layout_constraintStart_toStartOf="@id/btnBlue"
+        app:layout_constraintTop_toBottomOf="@id/btnBlue"
+        android:layout_marginTop="20dp"
+        />
+</androidx.constraintlayout.widget.ConstraintLayout>
